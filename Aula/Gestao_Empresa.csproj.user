@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Views\TelaAlteracoes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\TelaCadProduto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\TelaGestao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\TelaLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\TelaCadastro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\TelaInicio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
